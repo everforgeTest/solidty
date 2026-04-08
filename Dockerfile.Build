@@ -1,0 +1,15 @@
+FROM ubuntu:latest
+
+RUN apt-get update && apt-get install -y nodejs npm
+
+WORKDIR /simple-storage-contract
+
+RUN rm -rf ./*
+
+COPY package*.json /simple-storage-contract/
+
+RUN npm install
+
+COPY src /simple-storage-contract/src/
+
+RUN npm run buildLinux
