@@ -21,7 +21,7 @@ function loadEnv() {
     });
   } catch (_) {}
 }
-
+//435435
 const contract = async (ctx) => {
   console.log('SimpleStorage HotPocket contract running.');
   loadEnv();
